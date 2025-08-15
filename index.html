@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arif Rahman — Portofolio Web Developer</title>
+  <meta name="description" content="Portofolio pribadi Arif Rahman — Web Developer profesional dengan desain elegan, lengkap, dan responsif." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f4f6f9;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#0f172a;
+      --primary:#1d4ed8;
+      --secondary:#9333ea;
+      font-family: 'Inter', sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--accent);line-height:1.6}
+    .container{max-width:1200px;margin:0 auto;padding:20px}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+    .logo{font-weight:800;font-size:22px;color:var(--primary)}
+    nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:600;transition:0.3s}
+    nav a:hover{color:var(--secondary)}
+    .hero{display:flex;flex-wrap:wrap;align-items:center;gap:40px;padding:60px 0}
+    .hero-text{flex:1;min-width:300px}
+    .hero-text h1{font-size:40px;margin-bottom:15px}
+    .hero-text p{color:var(--muted);font-size:18px}
+    .hero img{flex:1;max-width:450px;border-radius:15px;box-shadow:0 4px 20px rgba(0,0,0,0.1)}
+    section{margin-top:80px}
+    h2{margin-bottom:10px;font-size:28px;color:var(--primary)}
+    p.section-desc{color:var(--muted);margin-bottom:30px;font-size:16px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+    .card{background:var(--card);padding:25px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.05);transition:transform 0.3s}
+    .card:hover{transform:translateY(-5px)}
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:15px}
+    .skill{background:var(--secondary);color:white;padding:5px 12px;border-radius:20px;font-size:14px}
+    form input, form textarea{width:100%;padding:12px;margin-bottom:15px;border:1px solid #d1d5db;border-radius:8px;font-size:14px}
+    form button{padding:12px 25px;background:var(--primary);color:white;border:none;border-radius:8px;font-weight:600;cursor:pointer;transition:0.3s}
+    form button:hover{background:var(--secondary)}
+    footer{text-align:center;padding:20px 0;color:var(--muted);margin-top:60px;font-size:14px;border-top:1px solid #e5e7eb}
+    @media(max-width:768px){.hero{flex-direction:column;text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Arif Rahman</div>
+      <nav>
+        <a href="#about">Tentang</a>
+        <a href="#services">Layanan</a>
+        <a href="#portfolio">Portofolio</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Halo, Saya Arif Rahman</h1>
+        <p>Web Developer freelance berpengalaman yang membantu bisnis, organisasi, dan personal membangun website yang elegan, responsif, dan berkinerja tinggi.</p>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">WordPress</span>
+        </div>
+      </div>
+      <img src="https://via.placeholder.com/450x350" alt="Foto Arif Rahman">
+    </section>
+
+    <section id="about">
+      <h2>Tentang Saya</h2>
+      <p class="section-desc">Saya memulai karier sebagai Web Developer sejak 2020 dan telah mengerjakan berbagai proyek mulai dari landing page sederhana hingga platform e-commerce. Saya mengutamakan desain yang elegan dan fungsional, serta memastikan setiap proyek mudah digunakan klien.</p>
+    </section>
+
+    <section id="services">
+      <h2>Layanan</h2>
+      <p class="section-desc">Beberapa layanan yang saya tawarkan:</p>
+      <div class="grid">
+        <div class="card">Landing Page Profesional</div>
+        <div class="card">Website Profil Perusahaan</div>
+        <div class="card">Toko Online / E‑Commerce</div>
+        <div class="card">Custom Web Application</div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Portofolio</h2>
+      <p class="section-desc">Proyek-proyek yang pernah saya kerjakan:</p>
+      <div class="grid">
+        <div class="card">Website Perusahaan</div>
+        <div class="card">Landing Page Produk</div>
+        <div class="card">E‑Commerce</div>
+        <div class="card">Sistem Booking Online</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Kontak</h2>
+      <p class="section-desc">Tertarik bekerja sama? Kirim pesan melalui form berikut:</p>
+      <form class="card" onsubmit="event.preventDefault();alert('Pesan terkirim!');">
+        <input type="text" placeholder="Nama" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Pesan" required></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+
+    <footer>
+      © 2025 Arif Rahman. Semua hak cipta dilindungi.
+    </footer>
+  </div>
+</body>
+</html>
